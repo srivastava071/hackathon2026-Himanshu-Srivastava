@@ -2,6 +2,15 @@
 
 This is an autonomous agent built for the Ksolves En(AI)bling Hackathon 2026. The agent independently processes incoming customer support tickets by planning, calling tools, recovering from mocked failures, and executing actions like refunds and escalations.
 
+## 🎥 Demo Video
+
+Watch the live demo here:  
+[https://your-google-drive-link](https://drive.google.com/file/d/1HYWnHINOPl3Fohw5HVOZlb-7OL8gxU-h/view?usp=sharing)
+
+Project Live Link:
+https://hackathon2026-himanshu-srivastava.onrender.com/
+
+
 **Features:**
 ✅ **Functional Agent**: Runnable `api.py` with a basic web dashboard for monitoring.
 ✅ **Architecture Diagram**: See `architecture.md` for the system topology.
@@ -60,3 +69,5 @@ Click the "Run Batch Processing" button to watch the autonomous agent visually p
 - **Confidence Calibration**: The model returns a 1-100 `confidence_score` for decisions.
 - **Schema Validation**: Agent I/O uses typed `pydantic` schemas.
 - **Audit Logging**: All actions and states are recorded for explainability.
+
+- 
