@@ -1,0 +1,262 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-002",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-003",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-004",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-005",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-006",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-007",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-008",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-009",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-010",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-011",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-012",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-013",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-014",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-015",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-016",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-017",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-018",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-019",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  },
+  {
+    "ticket_id": "TKT-020",
+    "classification": {
+      "category": "Unknown",
+      "urgency": "High",
+      "resolvable": "No"
+    },
+    "actions_taken": [],
+    "final_decision": "Escalated",
+    "response_to_customer": "",
+    "confidence_score": 0,
+    "audit_log": "Agent loop reached max iterations without finding a resolution. Automatically escalated."
+  }
+]

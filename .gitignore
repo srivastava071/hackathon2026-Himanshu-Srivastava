@@ -1,0 +1,29 @@
+# Environments & Secrets (FATAL RULES)
+.env
+.env.local
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Allow example configs
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Note: audit_log.json and failure_modes.md are explicitly NOT ignored 
+# because Step 2 of the submission requires them to be pushed to GitHub!

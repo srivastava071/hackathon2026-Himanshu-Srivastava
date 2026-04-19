@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopWave Autonomous Agent UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="acrylic-theme">
+
+    <!-- Animated Mesh Background -->
+    <div class="mesh-container">
+        <div class="mesh-blob blob-1"></div>
+        <div class="mesh-blob blob-2"></div>
+        <div class="mesh-blob blob-3"></div>
+        <div class="mesh-blob blob-4"></div>
+    </div>
+
+    <div class="app-container">
+        
+        <header class="app-header acrylic-card hover-lift">
+            <div class="logo-area">
+                <div class="logo-icon-premium">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h1 class="brand-text gradient-heading">ShopWave Live</h1>
+            </div>
+            <div class="controls">
+                <button id="runAllBtn" class="premium-btn">
+                    <span class="btn-text">Run Batch Processing</span>
+                    <span class="btn-loader hidden">...</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="grid-container">
+            <div class="stats-panel acrylic-card hover-lift">
+                <div class="stat-box">
+                    <h3>Total Tickets</h3>
+                    <p id="stat-total">0</p>
+                </div>
+                <div class="stat-box">
+                    <h3>Resolved</h3>
+                    <p id="stat-resolved" class="text-success">0</p>
+                </div>
+                <div class="stat-box">
+                    <h3>Escalated</h3>
+                    <p id="stat-escalated" class="text-warning">0</p>
+                </div>
+                <div class="stat-box">
+                    <h3>Processing</h3>
+                    <p id="stat-processing" class="text-processing">0</p>
+                </div>
+            </div>
+
+            <div class="tickets-area acrylic-card">
+                <div class="tickets-header">
+                    <h2>Queue Monitor</h2>
+                </div>
+                <div id="ticket-list" class="ticket-list">
+                    <!-- Ticket Items populated via JS -->
+                </div>
+            </div>
+        </main>
+
+        <!-- Audit Drawer -->
+        <div id="audit-drawer" class="audit-drawer hidden">
+            <div class="drawer-header">
+                <h2 id="drawer-title" class="drawer-title">Audit Log: TKT-001</h2>
+                <button id="close-drawer" class="btn-close">&times;</button>
+            </div>
+            <div class="drawer-body">
+                <div class="drawer-section">
+                    <div id="drawer-classification" class="classification-info acrylic-inset">
+                        <!-- Dynamic class info -->
+                    </div>
+                </div>
+                
+                <div class="drawer-section">
+                    <h3>Reasoning Chain</h3>
+                    <div id="drawer-timeline" class="timeline">
+                        <!-- Tool calls populated via JS -->
+                    </div>
+                </div>
+
+                <div class="final-decision-box acrylic-inset">
+                    <h3 id="drawer-final-status"></h3>
+                    <p id="drawer-response-text"></p>
+                    <p id="drawer-confidence"></p>
+                    <p class="audit-log-note" id="drawer-note"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="overlay" class="overlay hidden"></div>
+        <div id="toast-container" class="toast-container"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

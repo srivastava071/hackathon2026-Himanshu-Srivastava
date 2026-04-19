@@ -1,0 +1,8 @@
+[
+  {
+    "ticket_id": "TKT-005",
+    "status": "failed",
+    "error": "expected string or bytes-like object, got 'NoneType'",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Priyanshu\\Documents\\agentic-ai-hackathon\\main.py\", line 22, in _safe_process\n    result: FinalDecisionOutput = await process_ticket(ticket_data)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Priyanshu\\Documents\\agentic-ai-hackathon\\agent.py\", line 87, in process_ticket\n    tool_call_match = re.search(r\"<TOOL_CALL>(.*?)</TOOL_CALL>\", response_text, re.DOTALL)\n  File \"C:\\Python314\\Lib\\re\\__init__.py\", line 177, in search\n    return _compile(pattern, flags).search(string)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nTypeError: expected string or bytes-like object, got 'NoneType'\n"
+  }
+]
